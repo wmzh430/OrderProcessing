@@ -1,0 +1,144 @@
+2025-08-05 01:18:29.845 +05:00 [INF] Executed DbCommand (36ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM pg_class AS cls
+JOIN pg_namespace AS ns ON ns.oid = cls.relnamespace
+WHERE
+        cls.relkind IN ('r', 'v', 'm', 'f', 'p') AND
+        ns.nspname NOT IN ('pg_catalog', 'information_schema') AND
+        -- Exclude tables which are members of PG extensions
+        NOT EXISTS (
+            SELECT 1 FROM pg_depend WHERE
+                classid=(
+                    SELECT cls.oid
+                    FROM pg_class AS cls
+                             JOIN pg_namespace AS ns ON ns.oid = cls.relnamespace
+                    WHERE relname='pg_class' AND ns.nspname='pg_catalog'
+                ) AND
+                objid=cls.oid AND
+                deptype IN ('e', 'x')
+        )
+2025-08-05 01:18:30.296 +05:00 [INF] Now listening on: http://localhost:5000
+2025-08-05 01:18:30.298 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-08-05 01:18:30.298 +05:00 [INF] Hosting environment: Development
+2025-08-05 01:18:30.298 +05:00 [INF] Content root path: D:\AustraliaProjects\netTask\OrderProcessingService\src\OrderService.Api
+2025-08-05 01:19:27.997 +05:00 [INF] Application is shutting down...
+2025-08-05 01:19:52.196 +05:00 [INF] Executed DbCommand (49ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM pg_class AS cls
+JOIN pg_namespace AS ns ON ns.oid = cls.relnamespace
+WHERE
+        cls.relkind IN ('r', 'v', 'm', 'f', 'p') AND
+        ns.nspname NOT IN ('pg_catalog', 'information_schema') AND
+        -- Exclude tables which are members of PG extensions
+        NOT EXISTS (
+            SELECT 1 FROM pg_depend WHERE
+                classid=(
+                    SELECT cls.oid
+                    FROM pg_class AS cls
+                             JOIN pg_namespace AS ns ON ns.oid = cls.relnamespace
+                    WHERE relname='pg_class' AND ns.nspname='pg_catalog'
+                ) AND
+                objid=cls.oid AND
+                deptype IN ('e', 'x')
+        )
+2025-08-05 01:19:52.352 +05:00 [INF] Now listening on: http://localhost:5000
+2025-08-05 01:19:52.354 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-08-05 01:19:52.354 +05:00 [INF] Hosting environment: Development
+2025-08-05 01:19:52.354 +05:00 [INF] Content root path: D:\AustraliaProjects\netTask\OrderProcessingService\src\OrderService.Api
+2025-08-05 01:20:27.098 +05:00 [INF] Application is shutting down...
+2025-08-05 01:21:03.247 +05:00 [INF] Executed DbCommand (29ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM pg_class AS cls
+JOIN pg_namespace AS ns ON ns.oid = cls.relnamespace
+WHERE
+        cls.relkind IN ('r', 'v', 'm', 'f', 'p') AND
+        ns.nspname NOT IN ('pg_catalog', 'information_schema') AND
+        -- Exclude tables which are members of PG extensions
+        NOT EXISTS (
+            SELECT 1 FROM pg_depend WHERE
+                classid=(
+                    SELECT cls.oid
+                    FROM pg_class AS cls
+                             JOIN pg_namespace AS ns ON ns.oid = cls.relnamespace
+                    WHERE relname='pg_class' AND ns.nspname='pg_catalog'
+                ) AND
+                objid=cls.oid AND
+                deptype IN ('e', 'x')
+        )
+2025-08-05 01:21:03.326 +05:00 [INF] Now listening on: http://localhost:5000
+2025-08-05 01:21:03.326 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-08-05 01:21:03.327 +05:00 [INF] Hosting environment: Development
+2025-08-05 01:21:03.327 +05:00 [INF] Content root path: D:\AustraliaProjects\netTask\OrderProcessingService\src\OrderService.Api
+2025-08-05 01:21:08.006 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - null null
+2025-08-05 01:21:08.079 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - 200 null text/html;charset=utf-8 74.1087ms
+2025-08-05 01:21:08.134 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.js - null null
+2025-08-05 01:21:08.139 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.js - 200 null application/javascript;charset=utf-8 4.084ms
+2025-08-05 01:21:08.490 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - null null
+2025-08-05 01:21:08.558 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 67.7695ms
+2025-08-05 01:21:58.784 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/Orders - application/json 274
+2025-08-05 01:21:58.793 +05:00 [INF] Executing endpoint 'OrderService.Api.Controllers.OrdersController.CreateOrder (OrderService.Api)'
+2025-08-05 01:21:58.821 +05:00 [INF] Route matched with {action = "CreateOrder", controller = "Orders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateOrder(OrderService.Application.Commands.CreateOrderCommand) on controller OrderService.Api.Controllers.OrdersController (OrderService.Api).
+2025-08-05 01:21:58.888 +05:00 [INF] Processing CreateOrderCommand with 1 products.
+2025-08-05 01:21:59.225 +05:00 [INF] Executed DbCommand (29ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?', @p3='?', @p4='?', @p5='?' (DbType = Guid), @p6='?' (DbType = Int32), @p7='?', @p8='?', @p9='?' (DbType = Decimal)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Orders" ("OrderNumber", "CreatedAt", "InvoiceAddress_Value", "InvoiceCreditCardNumber_Value", "InvoiceEmailAddress_Value")
+VALUES (@p0, @p1, @p2, @p3, @p4);
+INSERT INTO "ProductDetails" ("OrderNumber", "ProductAmount", "ProductId", "ProductName", "ProductPrice")
+VALUES (@p5, @p6, @p7, @p8, @p9)
+RETURNING "Id";
+2025-08-05 01:21:59.277 +05:00 [INF] Order "7553be6f-7ea3-40ef-be8f-3c6528c22a7a" created successfully.
+2025-08-05 01:21:59.284 +05:00 [INF] Executing CreatedAtActionResult, writing value of type '<>f__AnonymousType1`1[[System.Guid, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-08-05 01:21:59.315 +05:00 [INF] Executed action OrderService.Api.Controllers.OrdersController.CreateOrder (OrderService.Api) in 489.3606ms
+2025-08-05 01:21:59.316 +05:00 [INF] Executed endpoint 'OrderService.Api.Controllers.OrdersController.CreateOrder (OrderService.Api)'
+2025-08-05 01:21:59.321 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/Orders - 201 null application/json; charset=utf-8 536.8344ms
+2025-08-05 01:22:00.572 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/Orders - application/json 274
+2025-08-05 01:22:00.572 +05:00 [INF] Executing endpoint 'OrderService.Api.Controllers.OrdersController.CreateOrder (OrderService.Api)'
+2025-08-05 01:22:00.572 +05:00 [INF] Route matched with {action = "CreateOrder", controller = "Orders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateOrder(OrderService.Application.Commands.CreateOrderCommand) on controller OrderService.Api.Controllers.OrdersController (OrderService.Api).
+2025-08-05 01:22:00.581 +05:00 [INF] Processing CreateOrderCommand with 1 products.
+2025-08-05 01:22:00.662 +05:00 [INF] Executed DbCommand (3ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?', @p3='?', @p4='?', @p5='?' (DbType = Guid), @p6='?' (DbType = Int32), @p7='?', @p8='?', @p9='?' (DbType = Decimal)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Orders" ("OrderNumber", "CreatedAt", "InvoiceAddress_Value", "InvoiceCreditCardNumber_Value", "InvoiceEmailAddress_Value")
+VALUES (@p0, @p1, @p2, @p3, @p4);
+INSERT INTO "ProductDetails" ("OrderNumber", "ProductAmount", "ProductId", "ProductName", "ProductPrice")
+VALUES (@p5, @p6, @p7, @p8, @p9)
+RETURNING "Id";
+2025-08-05 01:22:00.666 +05:00 [INF] Order "5c2203a2-4d7c-486a-bfb8-1204674d1431" created successfully.
+2025-08-05 01:22:00.666 +05:00 [INF] Executing CreatedAtActionResult, writing value of type '<>f__AnonymousType1`1[[System.Guid, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-08-05 01:22:00.667 +05:00 [INF] Executed action OrderService.Api.Controllers.OrdersController.CreateOrder (OrderService.Api) in 94.4539ms
+2025-08-05 01:22:00.667 +05:00 [INF] Executed endpoint 'OrderService.Api.Controllers.OrdersController.CreateOrder (OrderService.Api)'
+2025-08-05 01:22:00.667 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/Orders - 201 null application/json; charset=utf-8 95.8861ms
+2025-08-05 01:22:09.653 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Orders/5c2203a2-4d7c-486a-bfb8-1204674d1431 - null null
+2025-08-05 01:22:09.653 +05:00 [INF] Executing endpoint 'OrderService.Api.Controllers.OrdersController.GetOrder (OrderService.Api)'
+2025-08-05 01:22:09.664 +05:00 [INF] Route matched with {action = "GetOrder", controller = "Orders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetOrder(System.Guid) on controller OrderService.Api.Controllers.OrdersController (OrderService.Api).
+2025-08-05 01:22:09.674 +05:00 [INF] Retrieving order "5c2203a2-4d7c-486a-bfb8-1204674d1431".
+2025-08-05 01:22:10.000 +05:00 [INF] Executed DbCommand (3ms) [Parameters=[@__orderNumber_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT o0."OrderNumber", o0."CreatedAt", o0."InvoiceAddress_Value", o0."InvoiceCreditCardNumber_Value", o0."InvoiceEmailAddress_Value", p."OrderNumber", p."Id", p."ProductAmount", p."ProductId", p."ProductName", p."ProductPrice"
+FROM (
+    SELECT o."OrderNumber", o."CreatedAt", o."InvoiceAddress_Value", o."InvoiceCreditCardNumber_Value", o."InvoiceEmailAddress_Value"
+    FROM "Orders" AS o
+    WHERE o."OrderNumber" = @__orderNumber_0
+    LIMIT 1
+) AS o0
+LEFT JOIN "ProductDetails" AS p ON o0."OrderNumber" = p."OrderNumber"
+ORDER BY o0."OrderNumber", p."OrderNumber"
+2025-08-05 01:22:10.023 +05:00 [INF] Executing OkObjectResult, writing value of type 'OrderService.Application.DTOs.OrderDto'.
+2025-08-05 01:22:10.033 +05:00 [INF] Executed action OrderService.Api.Controllers.OrdersController.GetOrder (OrderService.Api) in 368.6312ms
+2025-08-05 01:22:10.033 +05:00 [INF] Executed endpoint 'OrderService.Api.Controllers.OrdersController.GetOrder (OrderService.Api)'
+2025-08-05 01:22:10.033 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Orders/5c2203a2-4d7c-486a-bfb8-1204674d1431 - 200 null application/json; charset=utf-8 380.2953ms
+2025-08-05 01:22:11.155 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Orders/5c2203a2-4d7c-486a-bfb8-1204674d1431 - null null
+2025-08-05 01:22:11.156 +05:00 [INF] Executing endpoint 'OrderService.Api.Controllers.OrdersController.GetOrder (OrderService.Api)'
+2025-08-05 01:22:11.156 +05:00 [INF] Route matched with {action = "GetOrder", controller = "Orders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetOrder(System.Guid) on controller OrderService.Api.Controllers.OrdersController (OrderService.Api).
+2025-08-05 01:22:11.157 +05:00 [INF] Retrieving order "5c2203a2-4d7c-486a-bfb8-1204674d1431".
+2025-08-05 01:22:11.164 +05:00 [INF] Executed DbCommand (3ms) [Parameters=[@__orderNumber_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT o0."OrderNumber", o0."CreatedAt", o0."InvoiceAddress_Value", o0."InvoiceCreditCardNumber_Value", o0."InvoiceEmailAddress_Value", p."OrderNumber", p."Id", p."ProductAmount", p."ProductId", p."ProductName", p."ProductPrice"
+FROM (
+    SELECT o."OrderNumber", o."CreatedAt", o."InvoiceAddress_Value", o."InvoiceCreditCardNumber_Value", o."InvoiceEmailAddress_Value"
+    FROM "Orders" AS o
+    WHERE o."OrderNumber" = @__orderNumber_0
+    LIMIT 1
+) AS o0
+LEFT JOIN "ProductDetails" AS p ON o0."OrderNumber" = p."OrderNumber"
+ORDER BY o0."OrderNumber", p."OrderNumber"
+2025-08-05 01:22:11.165 +05:00 [INF] Executing OkObjectResult, writing value of type 'OrderService.Application.DTOs.OrderDto'.
+2025-08-05 01:22:11.166 +05:00 [INF] Executed action OrderService.Api.Controllers.OrdersController.GetOrder (OrderService.Api) in 9.5097ms
+2025-08-05 01:22:11.166 +05:00 [INF] Executed endpoint 'OrderService.Api.Controllers.OrdersController.GetOrder (OrderService.Api)'
+2025-08-05 01:22:11.166 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Orders/5c2203a2-4d7c-486a-bfb8-1204674d1431 - 200 null application/json; charset=utf-8 10.3167ms
+2025-08-05 01:22:14.514 +05:00 [INF] Application is shutting down...

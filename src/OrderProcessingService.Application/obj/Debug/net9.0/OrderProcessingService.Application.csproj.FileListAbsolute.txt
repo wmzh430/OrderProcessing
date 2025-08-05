@@ -1,0 +1,61 @@
+D:\FREELANCE\OrderProcessingService\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.csproj.AssemblyReference.cache
+D:\FREELANCE\OrderProcessingService\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\FREELANCE\OrderProcessingService\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.AssemblyInfoInputs.cache
+D:\FREELANCE\OrderProcessingService\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.AssemblyInfo.cs
+D:\FREELANCE\OrderProcessingService\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.csproj.CoreCompileInputs.cache
+D:\FREELANCE\OrderProcessingService\src\OrderProcessingService.Application\bin\Debug\net9.0\OrderProcessingService.Application.deps.json
+D:\FREELANCE\OrderProcessingService\src\OrderProcessingService.Application\bin\Debug\net9.0\OrderProcessingService.Application.dll
+D:\FREELANCE\OrderProcessingService\src\OrderProcessingService.Application\bin\Debug\net9.0\OrderProcessingService.Application.pdb
+D:\FREELANCE\OrderProcessingService\src\OrderProcessingService.Application\bin\Debug\net9.0\OrderProcessingService.Domain.dll
+D:\FREELANCE\OrderProcessingService\src\OrderProcessingService.Application\bin\Debug\net9.0\OrderProcessingService.Domain.pdb
+D:\FREELANCE\OrderProcessingService\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderPro.8C04E831.Up2Date
+D:\FREELANCE\OrderProcessingService\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.dll
+D:\FREELANCE\OrderProcessingService\src\OrderProcessingService.Application\obj\Debug\net9.0\refint\OrderProcessingService.Application.dll
+D:\FREELANCE\OrderProcessingService\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.pdb
+D:\FREELANCE\OrderProcessingService\src\OrderProcessingService.Application\obj\Debug\net9.0\ref\OrderProcessingService.Application.dll
+D:\AustraliaProjects\netTask\OrderProcessingService\src\OrderProcessingService.Application\bin\Debug\net9.0\OrderProcessingService.Application.deps.json
+D:\AustraliaProjects\netTask\OrderProcessingService\src\OrderProcessingService.Application\bin\Debug\net9.0\OrderProcessingService.Application.dll
+D:\AustraliaProjects\netTask\OrderProcessingService\src\OrderProcessingService.Application\bin\Debug\net9.0\OrderProcessingService.Application.pdb
+D:\AustraliaProjects\netTask\OrderProcessingService\src\OrderProcessingService.Application\bin\Debug\net9.0\OrderProcessingService.Domain.dll
+D:\AustraliaProjects\netTask\OrderProcessingService\src\OrderProcessingService.Application\bin\Debug\net9.0\OrderProcessingService.Domain.pdb
+D:\AustraliaProjects\netTask\OrderProcessingService\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.csproj.AssemblyReference.cache
+D:\AustraliaProjects\netTask\OrderProcessingService\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\AustraliaProjects\netTask\OrderProcessingService\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.AssemblyInfoInputs.cache
+D:\AustraliaProjects\netTask\OrderProcessingService\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.AssemblyInfo.cs
+D:\AustraliaProjects\netTask\OrderProcessingService\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.csproj.CoreCompileInputs.cache
+D:\AustraliaProjects\netTask\OrderProcessingService\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderPro.8C04E831.Up2Date
+D:\AustraliaProjects\netTask\OrderProcessingService\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.dll
+D:\AustraliaProjects\netTask\OrderProcessingService\src\OrderProcessingService.Application\obj\Debug\net9.0\refint\OrderProcessingService.Application.dll
+D:\AustraliaProjects\netTask\OrderProcessingService\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.pdb
+D:\AustraliaProjects\netTask\OrderProcessingService\src\OrderProcessingService.Application\obj\Debug\net9.0\ref\OrderProcessingService.Application.dll
+D:\New Volume\dotnetS\dotnetTask\src\OrderProcessingService.Application\bin\Debug\net9.0\OrderProcessingService.Application.deps.json
+D:\New Volume\dotnetS\dotnetTask\src\OrderProcessingService.Application\bin\Debug\net9.0\OrderProcessingService.Application.dll
+D:\New Volume\dotnetS\dotnetTask\src\OrderProcessingService.Application\bin\Debug\net9.0\OrderProcessingService.Application.pdb
+D:\New Volume\dotnetS\dotnetTask\src\OrderProcessingService.Application\bin\Debug\net9.0\OrderProcessingService.Domain.dll
+D:\New Volume\dotnetS\dotnetTask\src\OrderProcessingService.Application\bin\Debug\net9.0\OrderProcessingService.Domain.pdb
+D:\New Volume\dotnetS\dotnetTask\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.csproj.AssemblyReference.cache
+D:\New Volume\dotnetS\dotnetTask\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\New Volume\dotnetS\dotnetTask\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.AssemblyInfoInputs.cache
+D:\New Volume\dotnetS\dotnetTask\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.AssemblyInfo.cs
+D:\New Volume\dotnetS\dotnetTask\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.csproj.CoreCompileInputs.cache
+D:\New Volume\dotnetS\dotnetTask\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.sourcelink.json
+D:\New Volume\dotnetS\dotnetTask\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderPro.8C04E831.Up2Date
+D:\New Volume\dotnetS\dotnetTask\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.dll
+D:\New Volume\dotnetS\dotnetTask\src\OrderProcessingService.Application\obj\Debug\net9.0\refint\OrderProcessingService.Application.dll
+D:\New Volume\dotnetS\dotnetTask\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.pdb
+D:\New Volume\dotnetS\dotnetTask\src\OrderProcessingService.Application\obj\Debug\net9.0\ref\OrderProcessingService.Application.dll
+D:\New Volume\dotnetP\dotnetTask\src\OrderProcessingService.Application\bin\Debug\net9.0\OrderProcessingService.Application.deps.json
+D:\New Volume\dotnetP\dotnetTask\src\OrderProcessingService.Application\bin\Debug\net9.0\OrderProcessingService.Application.dll
+D:\New Volume\dotnetP\dotnetTask\src\OrderProcessingService.Application\bin\Debug\net9.0\OrderProcessingService.Application.pdb
+D:\New Volume\dotnetP\dotnetTask\src\OrderProcessingService.Application\bin\Debug\net9.0\OrderProcessingService.Domain.dll
+D:\New Volume\dotnetP\dotnetTask\src\OrderProcessingService.Application\bin\Debug\net9.0\OrderProcessingService.Domain.pdb
+D:\New Volume\dotnetP\dotnetTask\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.csproj.AssemblyReference.cache
+D:\New Volume\dotnetP\dotnetTask\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\New Volume\dotnetP\dotnetTask\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.AssemblyInfoInputs.cache
+D:\New Volume\dotnetP\dotnetTask\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.AssemblyInfo.cs
+D:\New Volume\dotnetP\dotnetTask\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.csproj.CoreCompileInputs.cache
+D:\New Volume\dotnetP\dotnetTask\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderPro.8C04E831.Up2Date
+D:\New Volume\dotnetP\dotnetTask\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.dll
+D:\New Volume\dotnetP\dotnetTask\src\OrderProcessingService.Application\obj\Debug\net9.0\refint\OrderProcessingService.Application.dll
+D:\New Volume\dotnetP\dotnetTask\src\OrderProcessingService.Application\obj\Debug\net9.0\OrderProcessingService.Application.pdb
+D:\New Volume\dotnetP\dotnetTask\src\OrderProcessingService.Application\obj\Debug\net9.0\ref\OrderProcessingService.Application.dll
